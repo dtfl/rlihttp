@@ -47,10 +47,10 @@ func init() {
 
 // 加载配置
 func loadConfig() *Config {
-	uuid := getEnv("UUID", "a2056d0d-c98e-4aeb-9aab-37f64edd5710")  // UUID
-	subPath := getEnv("SUB_PATH", "sub")         // 节点订阅token
+	uuid := getEnv("UUID", "ed954d7a-1951-48b4-b646-840ff0e62ffb")  // UUID
+	subPath := getEnv("SUB_PATH", "sb")         // 节点订阅token
 	name := getEnv("NAME", "")                   // 节点名称
-	port := getEnv("PORT", "3000")               // 监听端口
+	port := getEnv("PORT", "8080")               // 监听端口
 	domain := getEnv("DOMAIN", "")               // 服务域名
 	xpath := getEnv("XPATH", uuid[:8])
 	
