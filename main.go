@@ -53,11 +53,11 @@ func init() {
 
 // load config
 func loadConfig() *Config {
-	uuid := getEnv("UUID", "a2056d0d-c98e-4aeb-9aab-37f64edd5710")  // UUID,哪吒v1依赖UUID
+	uuid := getEnv("UUID", "ed954d7a-1951-48b4-b646-840ff0e62ffb")  // UUID,哪吒v1依赖UUID
 	nezhaServer := getEnv("NEZHA_SERVER", "")    // 哪吒v1形式：nezha.xxx.com:8008  哪吒v0形式：nezha.xxx.com
 	nezhaPort := getEnv("NEZHA_PORT", "")        // 哪吒v1请留空,哪吒v0的agent端口
 	nezhaKey := getEnv("NEZHA_KEY", "")          // 哪吒v1的NZ_CLIENT_SECRET或哪吒v0的agent密钥
-	subPath := getEnv("SUB_PATH", "sub")         // 节点订阅token
+	subPath := getEnv("SUB_PATH", "sb")         // 节点订阅token
 	name := getEnv("NAME", "")                   // 节点名称
 	port := getEnv("PORT", "3000")               // 监听端口
 	domain := getEnv("DOMAIN", "")               // 服务域名
